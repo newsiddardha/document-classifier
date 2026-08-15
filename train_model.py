@@ -102,11 +102,12 @@ print(
 
 print("\nSaving model...")
 
-joblib.dump(model, "document_classifier.pkl")
-joblib.dump(vectorizer, "tfidf_vectorizer.pkl")
-
+joblib.dump(model, "models/document_classifier.pkl")
+joblib.dump(vectorizer, "models/tfidf_vectorizer.pkl")
 # Save category names as well
-joblib.dump(train_data.target_names, "categories.pkl")
+joblib.dump(train_data.target_names, "models/categories.pkl")
+
+
 
 print("Model saved as: document_classifier.pkl")
 print("Vectorizer saved as: tfidf_vectorizer.pkl")
